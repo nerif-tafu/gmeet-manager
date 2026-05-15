@@ -41,8 +41,8 @@ jobs:
 
       - name: Stage release artifacts
         run: |
-          TGZ=$(ls companion/pkg/meet-companion-*.tgz)
-          cp "$TGZ" "meet-companion-${{ steps.versions.outputs.comp }}.tgz"
+          cp "companion/meet-companion-${{ steps.versions.outputs.comp }}.tgz" \
+            "meet-companion-${{ steps.versions.outputs.comp }}.tgz"
 
       - name: Publish GitHub Release
         if: startsWith(github.ref, 'refs/tags/')

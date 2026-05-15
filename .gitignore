@@ -14,6 +14,7 @@ streaming.html
 *.mhtml
 companion/node_modules/
 companion/pkg/
+companion/meet-companion-*.tgz
 companion/yarn.lock
 companion/.yarn/
 
