@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Meet Recording Indicator",
+  "version": "1.4.3",
+  "description": "Shows whether your Google Meet is being recorded or live streamed. Syncs with Bitfocus Companion.",
+  "permissions": ["storage", "tabs", "alarms", "webNavigation"],
+  "host_permissions": [
+    "https://meet.google.com/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Meet recording status"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://meet.google.com/*"],
+      "js": ["meet-detect.js", "meet-join.js", "meet-control.js", "page-probe.js"],
+      "run_at": "document_idle",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://meet.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}

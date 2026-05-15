@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Meet Companion — Companion bridge</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 24px;
+        max-width: 420px;
+      }
+      label {
+        display: block;
+        margin-top: 16px;
+        font-weight: 600;
+      }
+      input[type="number"] {
+        width: 120px;
+        margin-top: 6px;
+        padding: 6px 8px;
+      }
+      p {
+        color: #5f6368;
+        font-size: 13px;
+        line-height: 1.4;
+      }
+      #saved {
+        color: #188038;
+        font-size: 13px;
+        margin-top: 12px;
+        min-height: 1em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Companion bridge</h1>
+    <p>
+      Must match the port in your Bitfocus Companion Meet Companion connection
+      (default <strong>33771</strong>).
+    </p>
+    <label>
+      <input type="checkbox" id="bridgeEnabled" checked />
+      Enable Companion sync
+    </label>
+    <label for="bridgePort">Bridge port</label>
+    <input type="number" id="bridgePort" min="1024" max="65535" value="33771" />
+    <motionless-div id="saved"></motionless-div>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "meet-companion",
+  "version": "1.0.5",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "format": "prettier -w .",
+    "package": "companion-module-build"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nerif-tafu/gmeet-manager.git"
+  },
+  "dependencies": {
+    "@companion-module/base": "~2.0.4"
+  },
+  "devDependencies": {
+    "@companion-module/tools": "^3.0.1",
+    "prettier": "^3.8.3"
+  },
+  "engines": {
+    "node": "^22.12"
+  },
+  "prettier": "@companion-module/tools/.prettierrc.json",
+  "packageManager": "yarn@4.12.0"
+}

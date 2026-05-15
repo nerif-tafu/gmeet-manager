@@ -1,0 +1,24 @@
+[project]
+name = "meet-companion"
+version = "0.1.0"
+description = "Check if a Google Meet is being recorded"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.49.0",
+    "google-api-python-client>=2.160.0",
+    "google-auth-httplib2>=0.2.0",
+    "google-auth-oauthlib>=1.2.0",
+]
+
+[project.scripts]
+is-meet-recording = "meet_companion.cli:main"
+who-in-meet = "meet_companion.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["meet_companion*"]

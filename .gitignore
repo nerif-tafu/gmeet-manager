@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+credentials.json
+token.json
+.browser-profile/
+*.egg-info/
+dist/
+build/
+streaming.html
+*.mhtml
+companion/node_modules/
+companion/pkg/
+companion/yarn.lock
+companion/.yarn/
+
+# Release artifacts (built in CI, not committed)
+*.tgz
+meet-companion-*.tgz
+meet-recording-indicator-*.zip

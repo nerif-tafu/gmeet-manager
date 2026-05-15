@@ -1,0 +1,51 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Google Sans", Roboto, system-ui, sans-serif;
+  font-size: 14px;
+  color: #202124;
+  min-width: 260px;
+}
+
+main {
+  padding: 16px;
+}
+
+.status {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.status + .status {
+  margin-top: 6px;
+}
+
+.status--yes {
+  color: #d93025;
+}
+
+.status--no {
+  color: #188038;
+}
+
+.status--unknown {
+  color: #5f6368;
+}
+
+.hint {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #5f6368;
+  line-height: 1.4;
+}
+
+.clues {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  font-size: 11px;
+  color: #80868b;
+}
